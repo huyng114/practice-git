@@ -1,4 +1,4 @@
-console.log("Hello World!");
+console.log("Code from master branch");
 
 console.log("Demo GIT Practice");
 
